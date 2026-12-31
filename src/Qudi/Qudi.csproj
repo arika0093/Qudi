@@ -1,6 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup></PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Spectre.Console" Version="0.58.0" />
     <ProjectReference Include="..\Qudi.Container.Microsoft\Qudi.Container.Microsoft.csproj" />
     <ProjectReference Include="..\Qudi.Visualizer\Qudi.Visualizer.csproj" />
   </ItemGroup>
